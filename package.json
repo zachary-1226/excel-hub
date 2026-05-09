@@ -1,0 +1,11 @@
+{
+  "name": "excel-hub",
+  "version": "1.0.0",
+  "description": "A sleek, lightweight web system for uploading, managing, and collaborating on excel data sheets.",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python start_service.py runserver 0.0.0.0:8000"
+  },
+  "dependencies": {},
+  "private": true
+}
